@@ -1,0 +1,54 @@
+{
+  "name": "bangers-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototype d'expérience de commande en ligne food-tech — étude personnelle de refonte UX.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "next": "15.1.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "zustand": "5.0.3",
+    "react-hook-form": "7.54.2",
+    "@hookform/resolvers": "3.10.0",
+    "zod": "3.24.1",
+    "lucide-react": "0.474.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "tailwind-merge": "2.6.0"
+  },
+  "devDependencies": {
+    "typescript": "5.7.3",
+    "@types/node": "22.10.7",
+    "@types/react": "19.0.7",
+    "@types/react-dom": "19.0.3",
+    "tailwindcss": "3.4.17",
+    "postcss": "8.5.1",
+    "autoprefixer": "10.4.20",
+    "tailwindcss-animate": "1.0.7",
+    "eslint": "8.57.1",
+    "eslint-config-next": "15.1.6",
+    "eslint-config-prettier": "9.1.0",
+    "prettier": "3.4.2",
+    "prettier-plugin-tailwindcss": "0.6.10",
+    "vitest": "2.1.8",
+    "@vitejs/plugin-react": "4.3.4",
+    "@testing-library/react": "16.2.0",
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/user-event": "14.5.2",
+    "jsdom": "25.0.1"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.62.3"
+  }
+}
